@@ -1,0 +1,167 @@
+/* Global styles */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f7f9fc;
+  color: #333;
+}
+
+h1, h2, h3, h4 {
+  margin: 0 0 1rem 0;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+/* Container and layout */
+.admin-dashboard-container,
+.dashboard-container,
+.auth-container,
+.card {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Form styles */
+.form, .form-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.form-grid {
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  display: grid;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccd0d5;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #4a90e2;
+  box-shadow: 0 0 6px #4a90e2aa;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+  user-select: none;
+  display: inline-block; /* Fix button display inside table cells */
+  min-width: 70px; /* Give buttons consistent minimum size */
+  margin-right: 0.5rem; /* Spacing between buttons */
+}
+
+.btn.primary {
+  background-color: #4a90e2;
+  color: white;
+}
+
+.btn.primary:hover {
+  background-color: #357ABD;
+}
+
+.btn.secondary {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.btn.secondary:hover {
+  background-color: #d9d9d9;
+}
+
+.btn.danger {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.btn.danger:hover {
+  background-color: #c0392b;
+}
+
+button.link-btn {
+  background: none;
+  color: #4a90e2;
+  padding: 0;
+  font-weight: 600;
+  border-radius: 0;
+}
+
+button.link-btn:hover {
+  text-decoration: underline;
+}
+
+/* Tables */
+table.claims-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.claims-table th,
+.claims-table td {
+  border-bottom: 1px solid #eee;
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: middle;
+  max-width: 140px;
+  white-space: nowrap;
+  overflow: visible; /* Allow buttons to be fully visible */
+  text-overflow: ellipsis;
+}
+
+.claims-table th {
+  background-color: #f9fafb;
+  font-weight: 700;
+  color: #4a4a4a;
+}
+
+.claims-table tr:hover {
+  background-color: #f0f5ff;
+}
+
+/* Ensure last column (actions) doesn't wrap and has enough width */
+.claims-table td:last-child {
+  white-space: nowrap;
+  width: 160px;
+}
+
+/* Error message */
+.error-msg {
+  color: #e74c3c;
+  font-weight: 600;
+  margin-top: 0.5rem;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .form-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .claims-table th,
+  .claims-table td {
+    white-space: normal;
+    max-width: none;
+  }
+}
